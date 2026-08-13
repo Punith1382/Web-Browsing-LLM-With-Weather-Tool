@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Local agent memory / conversation logs (user-specific, not for version control)
+AI Agents google feat/
+vault/
+
+# OS / editor
+.DS_Store
+.vscode/
